@@ -3,8 +3,7 @@
 An interactive Business Intelligence (BI) dashboard built with **Python**, **Streamlit**, and **Plotly** to analyze retail sales performance, customer demographics, and revenue trends.
 
 ## 🔗 Live Interactive Dashboard
-👉 **[View Live Dashboard on Streamlit Community Cloud](YOUR_STREAMLIT_LINK_HERE)**  
-*(Will be updated immediately after deployment)*
+👉 **[View Live Dashboard on Streamlit Community Cloud](https://executive-bi-dashboard-nada.streamlit.app/)**  
 
 ---
 
